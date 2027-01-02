@@ -1,28 +1,28 @@
 class JsonqueryGui < Formula
   desc "Native desktop GUI for browsing and querying large JSON files"
   homepage "https://github.com/nujufas/jsonquery_gui"
-  version "0.6.1"
+  version "0.6.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nujufas/jsonquery_gui/releases/download/v0.6.1/jsonquery_gui-0.6.1-macos-aarch64.tar.gz"
-      sha256 "054c27550de2750b6f5e988fa458a8bdf49cb53a185188414be52460c730fef1"
+      url "https://github.com/nujufas/jsonquery_gui/releases/download/v0.6.2/jsonquery_gui-0.6.2-macos-aarch64.tar.gz"
+      sha256 "a7c0da2141fca0afe8389aedf699b03b5238b294ab783be9c42b8eb0a8edd97f"
     end
     on_intel do
-      url "https://github.com/nujufas/jsonquery_gui/releases/download/v0.6.1/jsonquery_gui-0.6.1-macos-x86_64.tar.gz"
-      sha256 "cb799149bad2e2e34339f2617945a332fa420c80fb7bc69467357dcd2edae62a"
+      url "https://github.com/nujufas/jsonquery_gui/releases/download/v0.6.2/jsonquery_gui-0.6.2-macos-x86_64.tar.gz"
+      sha256 "f99f42123d097d8046185cbafd2cb3bbe4e958f289309af40545b72e96859a14"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nujufas/jsonquery_gui/releases/download/v0.6.1/jsonquery_gui-0.6.1-linux-aarch64.tar.gz"
-      sha256 "414b76984587b2682152aea13fa2814eb54e6a037bf5ad83a8b93effd63c64c0"
+      url "https://github.com/nujufas/jsonquery_gui/releases/download/v0.6.2/jsonquery_gui-0.6.2-linux-aarch64.tar.gz"
+      sha256 "f708b8534428c94c782e845168e2c08555e2bb1c3e25f9168eaf96f8e443b3e6"
     end
     on_intel do
-      url "https://github.com/nujufas/jsonquery_gui/releases/download/v0.6.1/jsonquery_gui-0.6.1-linux-x86_64.tar.gz"
-      sha256 "61eccd6f0458da0572c91842464fbfd702bbb538e764564e04edbb0408323824"
+      url "https://github.com/nujufas/jsonquery_gui/releases/download/v0.6.2/jsonquery_gui-0.6.2-linux-x86_64.tar.gz"
+      sha256 "f7f2bdc5039d51362eeeb1589f18889b8a0ac6103bca0ae0f3c2769e1420676f"
     end
   end
 
